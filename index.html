@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo 3</title>
+</head>
+<style>
+    body {}
+
+    .container {
+        position: relative;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-around;
+        font-size: 20px;
+    }
+
+    .left {
+        display: flex;
+        gap: 15px;
+    }
+
+    span {
+        color: green;
+    }
+
+    .boxes {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 1fr;
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .boxes img {
+        width: 500px;
+        height: auto;
+    }
+
+    .boxes1 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 1fr;
+        padding-left: 40px;
+        padding-right: 40px;
+        width: 1300px;
+        margin-top: 70px;
+
+    }
+
+    .boxes1 img {
+        width: 400px;
+        height: auto;
+    }
+
+    .table {
+        position: absolute;
+        top: 500px;
+        right: 50px;
+    }
+
+    .boxes2 {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        grid-template-rows: 1fr;
+        padding-left: 40px;
+        padding-right: 40px;
+
+    }
+
+    .boxes2 img {
+        width: 200px;
+        height: auto;
+    }
+
+    .box7 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .box8 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .box9 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .box10 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .box11 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .box12 {
+        border: 2px solid gray;
+        width: 200px;
+        height: 300px;
+        font-size: 30px;
+    }
+
+    .boxes3 {
+        text-align: center;
+        margin-top: 90px;
+        color: white;
+        background-color: pink;
+        height: 400px;
+        font-size: 25px;
+    }
+
+    .boxes4 {
+        display: flex;
+        margin-top: 50px;
+        padding-left: 40px;
+        padding-right: 40px;
+        font-size: 20px;
+        gap: 100px;
+    }
+
+    .boxes5 {
+        height: 400px;
+        background-color: rgb(199, 199, 199);
+        display: flex;
+        align-items: center;
+        gap: 80px;
+        padding-left: 100px;
+        font-size: 25px;
+    }
+
+    .boxes5 img {
+        width: 300px;
+    }
+
+    .box13 {
+        background-color: white;
+        height: 300px;
+        width: 300px;
+        border: 2px solid gray;
+    }
+
+    .box14 {
+        background-color: white;
+        height: 300px;
+        width: 300px;
+        border: 2px solid gray;
+    }
+
+    .box15 {
+        background-color: white;
+        height: 300px;
+        width: 300px;
+        border: 2px solid gray;
+    }
+
+    .box16 {
+        background-color: white;
+        height: 300px;
+        width: 300px;
+        border: 2px solid gray;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-areas: "box17 box18 box19 box20"
+            "box21 box21 box21 box21";
+        font-size: 18px;
+        gap: 100px;
+    }
+
+    .box17 {
+        border: 3px solid grey;
+        width: 200px;
+        height: 300px;
+        position: absolute;
+        top: 50px;
+        right: 900px;
+    }
+
+    .box18 {
+        border: 3px solid grey;
+        width: 200px;
+        height: 300px;
+        position: absolute;
+        top: 50px;
+        right: 700px;
+    }
+
+    .box19 {
+        border: 3px solid grey;
+        width: 200px;
+        height: 300px;
+        position: absolute;
+        top: 50px;
+        right: 500px;
+    }
+
+    .box20 {
+        border: 3px solid grey;
+        width: 200px;
+        height: 300px;
+        position: absolute;
+        top: 50px;
+        right: 300px;
+    }
+
+    .box21 {
+        border: 3px solid grey;
+        position: absolute;
+        width: 790px;
+        top: 380px;
+        right: 300px;
+    }
+    .boxes6 {
+        position: relative;
+        padding-left: 30px;
+        margin-top: 50px;
+    }
+
+    .about {
+        font-size: 30px;
+    }
+
+    .line {
+        height: 5px;
+        background-color: green;
+        border: none;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+</style>
+
+<body>
+    <div class="header">
+        <h1>GALLUP</h1>
+        <p>Workplace Advisory</p>
+        <p>CliftonStrengths</p>
+        <p>Research & Polling</p>
+        <p>Courses & Events</p>
+        <p>News & Insinghts</p>
+        <div class="left">
+            <p>Shop</p>
+            <p>Sign in</p>
+        </div>
+    </div>
+    <div class="container">
+        <div class="boxes">
+            <div class="box1">
+                <img src="1.png" width="300px">
+                <span>WORKPLACE</span>
+                <h3><b>Anemic Employee Engagement Points to Leadership Challenges</b></h3>
+                <p>Flattening engagement reflects a shift in how leaders must manage performance.</p>
+            </div>
+            <div class="box2">
+                <img src="2.png" width="300px">
+                <span>WORLD</span>
+                <h3><b>Tracking the World's Emotional Health</b></h3>
+                <p>Gallup's new report on emotional health shows negative emotions remain far above levels from a decade
+                    ago, with implications for global peace and health.</p>
+            </div>
+            <div class="box3">
+                <img src="3.png" width="300px">
+                <span>POLITICS</span>
+                <h3><b>Congress' Job Rating Sinks to 15%; Trump's Steady at 41%</b></h3>
+                <p>Congress' approval rating has sunk to 15%, mainly because of a sharp decline among Republicans.</p>
+            </div>
+        </div>
+        <div class="boxes1">
+            <div class="box4">
+                <img src="4.png">
+                <span>WORLD</span>
+                <h3><b>Russian Economic Outlook Dims After Post-Invasion High</b></h3>
+                <p> Gallup data show that Russians feel more positive about their economy than they did before the
+                    Ukraine invasion, but strain is beginning to appear.</p>
+            </div>
+            <div class="box5">
+                <img src="5.png">
+                <span>POLITICS</span>
+                <h3><b>Trust in Media at New Low of 28% in U.S.</b></h3>
+                <p>Americans' trust in newspapers, television and radio to report the news fully, accurately and fairly
+                    is at a new low of 28%.</p>
+            </div>
+            <div class="box6">
+                <img src="6.png">
+                <span>POLITICS</span>
+                <h3><b>Neither Party Dominates in Favorability or Trust</b></h3>
+                <p>Americans rate the Republican and Democratic parties similarly, but their reasons for liking or
+                    disliking each party vary greatly.</p>
+            </div>
+            <div class="table">
+                <h2>Trending Insights</h2>
+                <h6>U.S. Holiday Shoppers Plan to Spend Briskly</h6>
+                <hr>
+                <h6>Obesity Rate Declining in U.S.</h6>
+                <hr>
+                <h6>Russians' Approval of China Firms as Global Order Shifts</h6>
+                <hr>
+                <h6>Americans See Need for Third Party, but Offer Soft Support</h6>
+                <hr>
+                <h6>Americans Favor Spending Cuts Over More Taxes to Cut Deficit</h6>
+            </div>
+        </div>
+        <h2><b>Global Indicators</b></h2>
+        <p>Measuring progress on what matters most to workplaces and societies at large.</p>
+        <div class="boxes2">
+            <div class="box7">
+                <img src="7.png">
+                <span>INDICATOR</span>
+                <h6><b>Employee Engagement</b></h6>
+            </div>
+            <div class="box8">
+                <img src="8.png">
+                <span>INDICATOR</span>
+                <h6><b>Economic Performance & Financial Security</b></h6>
+            </div>
+            <div class="box9">
+                <img src="9.png">
+                <span>INDICATOR</span>
+                <h6><b>Hybrid Work</b></h6>
+            </div>
+            <div class="box10">
+                <img src="10.png">
+                <span>INDICATOR</span>
+                <h6><b>Employee Retention & Attraction</b></h6>
+            </div>
+            <div class="box11">
+                <img src="11.png">
+                <span>INDICATOR</span>
+                <h6><b>Life Evaluation Index</b></h6>
+            </div>
+            <div class="box12">
+                <img src="12.png">
+                <span>INDICATOR</span>
+                <h6><b>Employee Wellbeing</b></h6>
+            </div>
+        </div>
+    </div>
+    <div class="boxes3">
+        <span>FEATURED REPORT</span>
+        <h1><b>State of the World’s Emotional Health <br> 2025</b></h1>
+        <p>Get insights on how daily emotions — from worry and stress to enjoyment and respect — <br> connect to
+            peace,
+            wellbeing and global stability in Gallup’s inaugural global report.</p>
+        <button style="background-color: green; border: none;">READ THE REPORT</button>
+    </div>
+    <div class="boxes4">
+        <div class="right">
+            <h1><b>Emotions Closely Linked to <br> Fragile Peace</b></h1>
+            <p>The 2025 report finds that negative emotions remain elevated worldwide <br> and rise sharply in less
+                peaceful
+                societies, while positive emotions have <br> proven resilient.</p>
+        </div>
+        <div class="left">
+            <img src="13.png">
+            <span>WORLD</span>
+            <p><b>Tracking the World's Emotional Health</b></p>
+        </div>
+    </div>
+    <h2><b>More Reports</b></h2>
+    <div class="boxes5">
+        <div class="box13">
+            <img src="14.png">
+            <span>REPORT</span>
+            <p><b>State of the Global Workplace Report</b></p>
+        </div>
+        <div class="box14">
+            <img src="15.png">
+            <span>REPORT</span>
+            <p><b>World Happiness Report</b></p>
+        </div>
+        <div class="box15">
+            <img src="16.png">
+            <span>REPORT</span>
+            <p><b>Global Leadership Report: What Followers Want</b></p>
+        </div>
+        <div class="box16">
+            <img src="17.png">
+            <span>REPORT</span>
+            <p><b>Global Safety Report</b></p>
+        </div>
+    </div>
+    <div class="boxes6">
+        <div class="about">
+            <span>ABOUT GALLUP</span>
+            <h1>Analytics & Advice <br> That Empower <br> Leaders</h1>
+            <p>We provide data no one else has, to help you <br> make decisions no one else can. And we go <br> beyond
+                research to
+                help your organization <br> maximize human potential.</p>
+            <span><b>LEARN MORE ABOUT US</b></span>
+        </div>
+        <div class="grid">
+            <div class="box17" style="grid-area: box17;">
+                <span>OUR EXPERIENCE</span>
+                <h6><b>90+ years</b></h6>
+                <p>of public opinion survey <br> research expertise.</p>
+                <p><b>See our latest <br> insights</b></p>
+                </div>
+            <div class="box18" style="grid-area: box18;">
+                <span>OUR SCALE</span>
+                <h6><b>98%+</b></h6>
+                <p>of the world's population <br> is represented by <br> Gallup's World Poll.</p>
+                <p><b>Learn about our global <br> research </b></p>
+            </div>
+            <div class="box19" style="grid-area: box19;">
+                <span>OUR CLIENTS</span>
+                <h6><b>4,000+</b></h6>
+                <p>organizations use our <br> workplace performance <br> platform.</p>
+                <p><b>Explore the Gallup <br> Access platform </b></p>
+            </div>
+            <div class="box20" style="grid-area: box20;">
+                <span>OUR IMPACT</span>
+                <h6><b>36M+</b></h6>
+                <p>people have discovered <br> their CliftonStrengths</p>
+                <p><b>Learn about the <br> CliftonStrengths <br> assessment</b></p>
+            </div>
+            <div class="box21" style="box21;">
+                <h2><b>Connect With Us</b></h2>
+                <p>Learn how we can help you solve your most important challenges.</p>
+                <p><b>Contact Us </b></p>
+            </div>
+        </div>
+    </div>
+    <div class="line">
+        <hr style="background-color: green;">
+    </div>
+
+    <div class="footer">
+        <p>About Us</p>
+        <p>Careers</p>
+        <p>Locations</p>
+        <p>News</p>
+        <p>Store</p>
+
+        <p>Media Center</p>
+        <p>Gallup Speakers</p>
+        <p>Customer Support</p>
+        <button>CONTACT US</button>
+
+        <p>Subscribe to Our Latest Insights</p>
+        <input type="text" placeholder="Your Email Addres">
+        <button>SIGN UP</button>
+
+        <p>Copyright © 2025 Gallup, Inc. All rights reserved.</p>
+        <p>Cookie Preferences</p>
+        <p>Privacy Statement</p>
+        <p>Legal</p>
+        <p>Do Not Sell or Share My Personal Information</p>
+        <p>California Collection Notice</p>
+    </div>
+
+    </div>
+</body>
+
+</html>
